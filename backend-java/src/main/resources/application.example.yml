@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  neo4j:
+    uri: bolt://localhost:7687
+    authentication:
+      username: neo4j
+      password: 123456
+
+deepseek:
+  api-key: your-deepseek-api-key-here
+  api-url: https://api.deepseek.com
+  model: deepseek-chat
+  temperature: 0.7
+  max-tokens: 2048
+  connect-timeout: 10
+  read-timeout: 60
+
+app:
+  max-context-rounds: 5
+  safety-level: strict

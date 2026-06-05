@@ -1,0 +1,37 @@
+# Sensitive config
+.env
+NEO4J_PASSWORD.md
+backend-java/src/main/resources/application.yml
+
+# Build output
+backend-java/compile_stdout.txt
+backend-java/compile_stderr.txt
+
+# Maven
+backend-java/target/
+.m2-repository/
+
+# Node
+frontend-vue/node_modules/
+frontend-vue/dist/
+
+# Neo4j data
+neo4j-data/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Bundled tools (too large, download separately)
+tools/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+kg-python/__pycache__/
+kg-python/*.pyc
