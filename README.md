@@ -4,6 +4,8 @@
 
 用户可通过自然语言查询疾病、症状、药品、食物、检查等医学信息，系统从 **Neo4j 知识图谱**中检索结构化医学证据，结合 **DeepSeek 大模型**生成准确、安全的回答。
 
+> 本项目知识图谱数据与问答设计参考了 [QASystemOnMedicalKG](https://github.com/liuhuanyong/QASystemOnMedicalKG)，在此感谢原作者的贡献。
+
 ---
 
 ## 技术栈
